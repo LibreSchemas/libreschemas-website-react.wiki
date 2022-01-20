@@ -11,3 +11,4 @@ This is the source code for the LibreSchemas website located at [LibreSchemas.or
 `npm install`
 This installs all the packages listed in the `package.json` file into `node_modules` (We are using Node.JS).  All these packages come from [NPM](https://www.npmjs.com).
 7. Start a local dev server for the app with: `npm run dev`.  This will load the web server and it's location should be listed in the command window.  This is usually `https://localhost:3000`. If you open your browser at this location you should see the same as the instance of this running on [https://libreschemas.org](https://libreschemas.org).
+8. If you open your **libreschemas-website-react** (the root directory) in a code editor like Microsoft Visual Studio Code you will find the source code of all the pages in the `pages` directory. In the `components` directory are the files that hold the layout together such as `header.tsx` and `footer.tsx`.
